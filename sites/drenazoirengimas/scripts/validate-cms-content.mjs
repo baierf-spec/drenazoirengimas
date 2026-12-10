@@ -59,6 +59,7 @@ const fixed = [
   "lietaus-vandens-nuvedimas",
   "vanduo-sklype",
   "drenazas-ar-lietaus-nuotekos",
+  "drenazo-vamzdziai",
 ];
 for (const slug of fixed) {
   const a = articleSchema.parse(

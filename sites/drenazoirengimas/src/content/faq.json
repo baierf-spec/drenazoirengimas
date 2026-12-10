@@ -46,6 +46,15 @@
       }
     },
     {
+      "question": "Kokį drenažo vamzdį rinktis?",
+      "answer": "Vamzdis parenkamas pagal gruntą ir apkrovą: smėlingame grunte dažniausiai naudojamas vamzdis su geotekstilės filtru, molingame – su kokoso plaušo filtru, po važiuojama dalimi – standesnis vamzdis. Aplink nedidelį namą gamintojai dažniausiai nurodo apie 100 mm vidinio skersmens perforuotą vamzdį.",
+      "enabled": true,
+      "link": {
+        "href": "/drenazo-vamzdziai/",
+        "label": "Kaip pasirinkti drenažo vamzdį"
+      }
+    },
+    {
       "question": "Kuo skiriasi pamatų ir sklypo drenažas?",
       "answer": "Pamatų drenažas sprendžia vandens grunte problemą prie pastato, o sklypo drenažas – užmirkstančiose teritorijos vietose. Abi sistemos priklauso nuo grunto, reljefo ir nuvedimo sąlygų. Pamatų drenažas neatstoja hidroizoliacijos.",
       "enabled": true,

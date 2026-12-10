@@ -1,0 +1,126 @@
+{
+  "slug": "drenazo-vamzdziai",
+  "title": "Drenažo vamzdžiai: kaip pasirinkti tipą, filtrą ir skersmenį",
+  "description": "Kokį drenažo vamzdį rinktis: PVC ar PP, su geotekstile, kokosu ar be filtro, kokio skersmens ir nuolydžio. Kas lemia vamzdžio tinkamumą sklypui ir pamatams.",
+  "intro": "Drenažo vamzdis parenkamas pagal gruntą, vandens kiekį ir apkrovą virš trasos, o ne pagal kainą už metrą. Smėlingame grunte dažniausiai naudojamas vamzdis su geotekstilės filtru, molingame – su kokoso plaušo filtru, o stabiliame grunte gali tikti ir vamzdis be filtro. Aplink nedidelį namą gamintojai dažniausiai nurodo apie 100 mm vidinio skersmens perforuotą vamzdį su 4–5 mm metrui nuolydžiu. Tačiau vien tinkamas vamzdis neužtikrina veikiančio drenažo: lemia ir žvyro sluoksnis, nuolydis, patikros šuliniai bei vieta, kur vanduo nuvedamas.",
+  "sections": [
+    {
+      "id": "kas-yra-drenazo-vamzdis",
+      "title": "Kas yra drenažo vamzdis ir kuo jis skiriasi nuo kanalizacijos vamzdžio",
+      "text": [
+        "Drenažo vamzdis – perforuotas vamzdis, kuris surenka vandenį iš aplinkinio grunto ir nuveda jį nuolydžiu į šulinį ar kitą priėmimo vietą. Vanduo į jį patenka per sienelės plyšelius, todėl vamzdis visada klojamas vandeniui pralaidžiame sluoksnyje, dažniausiai žvyre ar skaldoje.",
+        "Kanalizacijos ar lietaus nuotekų vamzdis yra sandarus: jis tik perneša vandenį iš taško A į tašką B. Todėl lietaus vandenį nuo stogo paprastai rekomenduojama vesti atskiru, sandariu vamzdynu, o ne leisti į drenažo liniją – kitaip liūties metu drenažas gali tapti vandens tiekimo į gruntą prie pamatų keliu.",
+        "Drenažas taip pat nėra hidroizoliacija. Jis sumažina vandens kiekį grunte prie pamatų, tačiau jei drėgmė patenka per pažeistą pamatų izoliaciją, vien naujas vamzdis problemos neišspręs – tada vertinami abu klausimai kartu."
+      ]
+    },
+    {
+      "id": "pvc-ar-pp",
+      "title": "PVC ar PP: medžiaga, standumas ir perforacija",
+      "text": [
+        "Sklypuose ir aplink namus dažniausiai naudojami gofruoti vienos sienelės PVC drenažo vamzdžiai, tiekiami rulonais. Gofruota sienelė suteikia lankstumo ir atsparumo gniuždymui, o perforacija paprastai išdėstyta per visą apskritimą.",
+        "Vamzdžio atsparumą apkrovai rodo žiedinis standumas (SN, kN/m²). Lietuvoje parduodamų PVC drenažo vamzdžių standumas, gamintojų duomenimis, dažniausiai yra apie SN4 ir daugiau. Dviejų sienelių PP vamzdžiai, kurių standumas nuo SN8, gamintojų rekomenduojami ten, kur virš trasos važinėja transportas: keliams, automobilių stovėjimo aikštelėms, apkrautoms teritorijoms.",
+        "Plyšelių dydis ir jų išdėstymas lemia, kaip greitai vanduo patenka į vamzdį ir kiek smulkių dalelių gali patekti kartu su juo. Gofruotų PVC drenažo vamzdžių plyšeliai yra vos kelių milimetrų ilgio ir apie 1–2,5 mm pločio, o perforacija dažniausiai išdėstyta per visą apskritimą (360°).",
+        "Dviejų sienelių PP vamzdžiai gaminami ir su daline perforacija – pavyzdžiui, 220° ar 120°. Pipelife kataloge visapusė perforacija nurodoma esant aukštam gruntiniam vandeniui, o dalinė – kai gruntas mažai pralaidus ir gruntinis vanduo žemai, bet reikia surinkti paviršinį vandenį. Tokiu atveju neperforuota apatinė vamzdžio dalis veikia kaip latakas ir vanduo mažiau sunkiasi atgal į gruntą.",
+        "Privačiam namui ar sklypui dažniausiai užtenka įprasto perforuoto PVC vamzdžio. Dalinės perforacijos sprendimai aktualesni didesnėms teritorijoms ir sudėtingesnėms vandens sąlygoms.",
+        "Jei drenažo trasa eis po įvažiavimu ar aikštele, apie tai verta pasakyti iš karto – nuo to priklauso vamzdžio tipas, užpylimo gylis ir konstrukcija."
+      ]
+    },
+    {
+      "id": "filtras-pagal-grunta",
+      "title": "Filtras pagal gruntą: geotekstilė, kokosas ar be filtro",
+      "text": [
+        "Filtras (apvalkalas) apsaugo vamzdį nuo smulkių grunto dalelių, kurios ilgainiui gali užnešti plyšelius. Netinkamai parinktas filtras yra viena dažniausių priežasčių, kodėl drenažas po kelerių metų veikia prasčiau.",
+        "Filtrą verta parinkti pagal tą grunto sluoksnį, kuriame bus vamzdis, o ne pagal paviršių. Esant abejonių, gruntą padeda įvertinti geologiniai tyrinėjimai arba patyręs rangovas, apžiūrėjęs atkastą tranšėją."
+      ],
+      "list": [
+        "Vamzdis su geotekstilės filtru – gamintojų nurodomas smėlingam gruntui.",
+        "Vamzdis su kokoso plaušo filtru – gamintojų nurodomas molingam gruntui.",
+        "Vamzdis be filtro – tinka stabiliam gruntui, kai užnešimo rizika maža.",
+        "Durpingas gruntas – geotekstilės filtro naudoti nerekomenduojama.",
+        "Geležingas gruntas – filtrus naudoti atsargiai, linijas daryti trumpesnes, nes geležies junginiai gali užkimšti vamzdį."
+      ]
+    },
+    {
+      "id": "skersmuo",
+      "title": "Kokio skersmens vamzdžio reikia",
+      "text": [
+        "Skersmuo priklauso nuo surenkamo vandens kiekio ir linijos ilgio. Pipelife techniniame kataloge nurodoma, kad nedideliems, iki 200 m² ploto pastatams hidraulinis skaičiavimas paprastai neatliekamas ir naudojamas perforuotas vamzdis, kurio vidinis skersmuo 100 mm (mažiausiai 75 mm).",
+        "Rinkoje vamzdžiai žymimi dviem skaičiais, pavyzdžiui, 113/126 – tai vidinis ir išorinis skersmuo milimetrais. Lyginant pasiūlymus svarbu žiūrėti į tą patį rodiklį, kad 110 mm ir 100 mm vamzdžiai nebūtų supainioti.",
+        "Sklypo drenažui su keliomis šakomis surinktas vanduo paprastai suvedamas į didesnio skersmens kolektorių. Jo skersmenį ir nuolydį turėtų nustatyti projektuotojas ar rangovas pagal konkrečias sąlygas."
+      ]
+    },
+    {
+      "id": "nuolydis-ir-gylis",
+      "title": "Nuolydis ir gylis: skaičiai, kuriuos verta žinoti",
+      "text": [
+        "Nuolydis – tai, kiek vamzdis pažemėja kiekvienam metrui. Žiediniam drenažui aplink pastatus Pipelife katalogas nurodo 4–5 ‰, t. y. 4–5 mm metrui. Vokiškas standartas DIN 4095 pamatų drenažui taip pat orientuojasi į ne mažesnį kaip apie 0,5 % (5 mm metrui) nuolydį. Kolektoriams tas pats katalogas nurodo 1–2 %.",
+        "Gylis priklauso nuo tikslo. Aplink pamatus drenažas klojamas pagal pamatų gylį ir hidroizoliaciją, sklype – pagal tai, kiek reikia pažeminti gruntinio vandens lygį ir kur yra vandens priėmimo vieta. Gamintojas pabrėžia, kad vamzdis turi būti ten, kur vanduo jame neužšąla, o po važiuojamomis vietomis jį turi dengti pakankamas grunto sluoksnis.",
+        "Svarbiausia, kad nuolydis būtų tolygus visoje linijoje. Įdubimai ir „kupros“ sulaiko vandenį ir dumblą, todėl nuolydis tikrinamas prieš užpilant tranšėją."
+      ]
+    },
+    {
+      "id": "zvyras-ir-sulinys",
+      "title": "Žvyro sluoksnis, patikros šuliniai ir išleidimas",
+      "text": [
+        "Vamzdis klojamas ant pagrindo ir apsupamas filtruojančiu žvyro ar skaldos sluoksniu. Pipelife kataloge šio sluoksnio storis nurodomas ne mažesnis kaip 15 cm smėlyje, 15–20 cm priemolyje ir daugiau nei 20 cm molingame ar dulkiškame grunte. Plastikinis vamzdis yra lankstus, todėl be tinkamo pagrindo jis gali deformuotis.",
+        "Patikros šuliniai įrengiami linijų pradžiose ir prie išleidimo, o pamatų drenaže – paprastai ir posūkiuose. Per juos galima pažiūrėti, ar vanduo teka, ir prireikus praplauti vamzdį. Mažose sistemose paskutinis šulinys prieš išleidimą, gamintojo duomenimis, turėtų turėti ne mažesnę kaip 35 l nusodintuvo talpą.",
+        "Surinktas vanduo turi turėti kur nutekėti: į griovį, lietaus nuotekų tinklą (jei leidžia tinklų valdytojas), infiltracijos įrenginį ar siurblinę, jei priėmimo vieta aukščiau už drenažo dugną. Be aiškaus išleidimo drenažo vamzdis tik surinks vandenį į vieną vietą."
+      ]
+    },
+    {
+      "id": "prieziura",
+      "title": "Priežiūra: kaip žinoti, kad drenažas veikia",
+      "text": [
+        "Gerai įrengtam drenažui kasdienės priežiūros nereikia, tačiau jį verta pasitikrinti bent kartą per metus, ypač pavasarį po polaidžio ir po ilgų liūčių. Paprasčiausias būdas – atidaryti patikros šulinius ir pažiūrėti, ar vanduo teka, ar dugne nesikaupia dumblas ir smėlis.",
+        "Jei nusodintuve kaupiasi daug nuosėdų, vandens tekėjimas sulėtėjo arba prie pamatų vėl atsirado drėgmė, vamzdžius galima praplauti per šulinius. Praplovimas padeda tik tada, kai vamzdis neužneštas visame ilgyje ir nėra deformuotas – kitu atveju tenka ieškoti priežasties: netinkamo filtro, nuolydžio klaidos ar pažeidimo.",
+        "Patikrinkite ir išleidimo vietą: užaugęs griovys, užšalęs ar užneštas išleidimo vamzdis gali sustabdyti visą sistemą, nors pati drenažo linija tvarkinga."
+      ]
+    },
+    {
+      "id": "klaidos",
+      "title": "Dažniausios klaidos renkantis ir klojant vamzdį",
+      "text": [
+        "Daugumą problemų sukelia ne pats vamzdis, o jo parinkimas ir įrengimo detalės. Prieš užpilant tranšėją verta paprašyti rangovo nuotraukų – vėliau šių klaidų nebesimatys."
+      ],
+      "list": [
+        "Filtras parinktas „universalus“, neatsižvelgiant į gruntą",
+        "Lietaus vanduo nuo stogo įleidžiamas į drenažo liniją",
+        "Nuolydis netolygus arba netikrintas prieš užpilant",
+        "Vamzdis paklotas tiesiai į molį be žvyro sluoksnio",
+        "Nėra patikros šulinių, todėl sistemos neįmanoma patikrinti ir praplauti",
+        "Nėra numatyta, kur bus išleidžiamas surinktas vanduo",
+        "Po važiuojama dalimi naudojamas nepakankamo standumo vamzdis"
+      ]
+    },
+    {
+      "id": "ka-aptarti-su-rangovu",
+      "title": "Ką aptarti su rangovu prieš darbus",
+      "text": [
+        "Lyginant pasiūlymus naudinga, kad visi rangovai nurodytų tuos pačius dalykus. Tada matosi, ar skiriasi kaina, ar darbų apimtis.",
+        "Galutinį sprendimą priima rangovas ar projektuotojas, įvertinęs objektą. Šis straipsnis padeda pasiruošti pokalbiui, bet neatstoja projekto."
+      ],
+      "list": [
+        "Vamzdžio tipas, žiedinis standumas ir skersmuo (vidinis/išorinis)",
+        "Filtro tipas ir kodėl jis tinka jūsų gruntui",
+        "Žvyro sluoksnio storis ir frakcija, ar naudojama geotekstilė tranšėjai",
+        "Numatomas nuolydis ir kaip jis bus patikrintas",
+        "Patikros šulinių skaičius ir vietos",
+        "Vandens išleidimo vieta ir ar reikės siurblio",
+        "Ar į kainą įtrauktas grunto išvežimas ir gerbūvio atkūrimas"
+      ]
+    },
+    {
+      "id": "saltiniai",
+      "title": "Šaltiniai",
+      "text": [
+        "Straipsnyje pateikti duomenys paimti iš gamintojų techninės dokumentacijos ir standartų aprašymų. Konkrečiam objektui jie pritaikomi tik įvertinus vietos sąlygas."
+      ],
+      "list": [
+        "Drenažo sistemų techninis katalogas, Pipelife Lietuva, 2026",
+        "Drenažo vamzdžiai: produktų aprašymas, Wavin Lietuva, 2026",
+        "DIN 4095 „Baugrund; Dränung zum Schutz baulicher Anlagen; Planung, Bemessung und Ausführung“, DIN, 1990"
+      ]
+    }
+  ],
+  "enabled": true
+}
